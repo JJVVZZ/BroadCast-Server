@@ -1,0 +1,7 @@
+.vs/
+*.db
+*.ipch
+*.exe
+*.obj
+bin/
+out/
